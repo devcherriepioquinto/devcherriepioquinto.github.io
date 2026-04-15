@@ -1,0 +1,164 @@
+@font-face {
+  font-family: 'Epilogue';
+  src: url('./assets/fonts/Epilogue-VariableFont_wght.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Epilogue';
+  src: url('./assets/fonts/Epilogue-Italic-VariableFont_wght.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  src: url('./assets/fonts/Manrope-VariableFont_wght.woff2') format('woff2');
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --font-body: 'Manrope', sans-serif;
+  --font-heading: 'Epilogue', sans-serif;
+
+  /* Text */
+  --color-text-heading: #1E1B17;
+  --color-text-body: #504536;
+  --color-text-accent: #7C5400;
+  --color-text-accent-soft: rgb(124, 84, 0, 0.5);
+  --color-text-white: #ffffff;
+
+  /* Backgrounds */
+  --color-bg: #FFF8F1;
+  --color-bg-alt: #F9F3EB;
+
+  /* Surfaces */
+  --color-surface-low: #F9F3EB;
+  --color-surface: #FFF8F1;
+  --color-surface-high: #E8E1DA;
+  --color-surface-high-soft: #EEE7DF;
+  --color-surface-highlight: #F4DFC6;
+
+  /* Border/Outline */
+  --color-border: #827564;
+  --color-border-alt: #7C5400;
+  --color-outline: rgba(0, 0, 0, 0.1);
+  
+  /* Accent */
+  --color-accent: #7C5400;
+  --color-accent-soft: rgb(124, 84, 0, 0.3);
+  --color-accent-strong: #9C6B00;
+
+  /* Buttons */
+  --color-button-primary-bg: var(--color-accent);
+  --color-button-primary-text: var(--color-text-white);
+  --color-button-primary-hover: var(--color-accent-strong);
+
+  --color-button-secondary-bg: var(--color-surface-high);
+  --color-button-secondary-text: var(--color-text-body);
+  --color-button-secondary-hover: var(--color-surface-high-soft);
+
+  --color-button-transparent-bg: transparent;
+  --color-button-transparent-text: var(--color-text-accent);
+  --color-button-transparent-border: var(--color-border);
+  --color-button-transparent-hover-bg: var(--color-accent);
+  --color-button-transparent-hover-text: var(--color-text-white);
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  max-width: 100%;
+  margin: 0 auto;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+h1,
+h2 {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  color: var(--color-text-heading);
+}
+h3,
+h4 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--color-text-heading);
+}
+h1 {
+  font-size: 48px;
+  @media (min-width: 1024px) {
+    font-size: 96px;
+    letter-spacing: -4.8px;
+  }
+  @media (max-width: 320px) {
+    font-size: 40px;
+  }
+}
+h2 {
+  font-size: 40px;
+  letter-spacing: -0.9px;
+  @media (min-width: 1024px) {
+    font-size: 60px;
+    letter-spacing: -1.5px;
+  }
+}
+h3 {
+  font-size: 24px;
+  letter-spacing: -0.9px;
+}
+p {
+  font-family: var(--font-body);
+  color: var(--color-text-body);
+  margin: 0;
+  font-size: 18px;
+  @media (min-width: 1024px) {
+    font-size: 20px;
+  }
+}
+span {
+  font-family: var(--font-body);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--color-bg);
+}
+
+.container-lg {
+  max-width: 1280px;
+  width: 100%;
+}
+
+.container-base {
+  max-width: 1216px;
+  width: 100%;
+}
+
+.container-sm {
+  max-width: 1024px;
+  width: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
